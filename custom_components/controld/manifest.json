@@ -11,5 +11,5 @@
   "loggers": ["custom_components.controld"],
   "requirements": [],
   "version": "1.0.0",
-  "homeassistant": "2025.1.0"
+  "homeassistant": "2025.1"
 }
